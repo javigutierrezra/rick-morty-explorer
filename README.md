@@ -35,6 +35,10 @@ npm run dev
 Abrir en:
 http://localhost:5173
 
+DEPLOY (Netlify)
+URL del sitio:
+https://sparkling-kangaroo-9b73f7.netlify.app/
+
 👩🏻‍💻 Autora
 
 Desarrollado por Javiera Carolina Gutiérrez Álvarez 💙✨
